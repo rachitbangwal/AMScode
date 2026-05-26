@@ -90,7 +90,7 @@
 ## Getting Started
 In the `AMScode/IDE` folder:
 ### Environment Setup
-Create a .env file in the `IDE/` and make sure to change `user` and `password` fields:
+Create a .env file in the `IDE/server` and make sure to change `user` and `password` fields:
 ```
 DB_USER=user
 DB_PASSWORD=password
