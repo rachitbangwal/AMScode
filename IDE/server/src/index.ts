@@ -7,10 +7,12 @@ import pino from 'pino';
 
 // IDE routes
 import { compileRouter } from './routes/compile.js';
+import { deployRouter } from './routes/deploy.js';
 import { parseRouter } from './routes/parse.js';
 import { sessionsRouter } from './routes/sessions.js';
 import { ingestRouter } from './routes/ingest.js';
 import { fsRouter } from './routes/fs.js';
+import { grammarRouter } from './routes/grammar.js';
 
 // Platform routes
 import { authRouter } from './routes/auth.js';
@@ -40,10 +42,12 @@ app.use(express.json({ limit: '10mb' }));
 
 // ─── IDE Routes ──────────────────────────────────────────────
 app.use('/api/compile', compileRouter);
+app.use('/api/deploy', deployRouter);
 app.use('/api/parse', parseRouter);
 app.use('/api/sessions', sessionsRouter);
 app.use('/api/ingest', ingestRouter);
 app.use('/api/fs', fsRouter);
+app.use('/api/grammar', grammarRouter);
 
 // ─── Platform Routes ─────────────────────────────────────────
 app.use('/api/auth', authRouter);

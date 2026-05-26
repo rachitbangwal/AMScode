@@ -1,0 +1,168 @@
+2026-01-01T00:00:00.000Z INFO Application started
+2026-05-26T21:59:48.314Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T21:59:50.931Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T21:59:51.316Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T21:59:53.945Z ERROR Connection timeout on DB_POOL
+2026-05-26T21:59:54.319Z ERROR Connection timeout on DB_POOL
+2026-05-26T21:59:56.953Z FATAL Out of memory - crash imminent
+2026-05-26T21:59:57.326Z INFO Page requested /home
+2026-05-26T21:59:59.961Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:00:00.334Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:02.964Z WARN High memory usage detected
+2026-05-26T22:00:03.337Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:05.967Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:06.345Z INFO Page requested /home
+2026-05-26T22:00:08.980Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:00:09.354Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:11.988Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:12.361Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:14.993Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:00:15.368Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:18.000Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:00:18.374Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:21.001Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:00:21.374Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:00:24.016Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:24.377Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:27.024Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:00:27.384Z WARN SQL syntax warning in query
+2026-05-26T22:00:30.024Z WARN SQL syntax warning in query
+2026-05-26T22:00:30.387Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:33.031Z WARN High memory usage detected
+2026-05-26T22:00:33.393Z INFO User logged in
+2026-05-26T22:00:36.039Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:36.396Z INFO User logged in
+2026-05-26T22:00:39.046Z FATAL Out of memory - crash imminent
+2026-05-26T22:00:39.399Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:00:42.056Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:42.415Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:45.069Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:45.429Z WARN SQL syntax warning in query
+2026-05-26T22:00:48.074Z INFO User logged in
+2026-05-26T22:00:48.433Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:51.085Z WARN High memory usage detected
+2026-05-26T22:00:51.447Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:00:54.092Z INFO User logged in
+2026-05-26T22:00:54.451Z WARN SQL syntax warning in query
+2026-05-26T22:00:57.096Z INFO User logged in
+2026-05-26T22:00:57.456Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:01:00.102Z WARN SQL syntax warning in query
+2026-05-26T22:01:00.460Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:03.103Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:03.464Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:01:06.107Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:06.467Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:01:09.114Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:09.473Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:12.117Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:01:12.478Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:15.117Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:01:15.487Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:01:18.119Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:18.495Z FATAL Out of memory - crash imminent
+2026-05-26T22:01:21.122Z INFO User logged in
+2026-05-26T22:01:21.498Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:01:24.133Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:24.510Z INFO Page requested /home
+2026-05-26T22:01:27.136Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:01:27.517Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:01:30.144Z WARN High memory usage detected
+2026-05-26T22:01:30.519Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:33.146Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:01:33.521Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:36.146Z WARN High memory usage detected
+2026-05-26T22:01:36.531Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:01:39.152Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:39.538Z INFO Page requested /home
+2026-05-26T22:01:42.152Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:01:42.540Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:01:45.153Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:01:45.542Z WARN High memory usage detected
+2026-05-26T22:01:48.159Z INFO Page requested /home
+2026-05-26T22:01:48.546Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:01:51.174Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:01:51.560Z INFO Page requested /home
+2026-05-26T22:01:54.183Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:01:54.573Z WARN SQL syntax warning in query
+2026-05-26T22:01:57.186Z INFO Page requested /home
+2026-05-26T22:01:57.577Z WARN High memory usage detected
+2026-05-26T22:02:00.190Z INFO User logged in
+2026-05-26T22:02:00.578Z INFO User logged in
+2026-05-26T22:02:03.199Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:02:03.584Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:02:06.205Z WARN SQL syntax warning in query
+2026-05-26T22:02:06.595Z FATAL Out of memory - crash imminent
+2026-05-26T22:02:09.205Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:02:09.595Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:02:12.213Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:02:12.601Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:02:15.225Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:02:15.601Z FATAL Out of memory - crash imminent
+2026-05-26T22:02:18.234Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:02:18.616Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:02:21.246Z FATAL Out of memory - crash imminent
+2026-05-26T22:02:21.631Z FATAL Out of memory - crash imminent
+2026-05-26T22:02:24.260Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:02:24.639Z WARN High memory usage detected
+2026-05-26T22:02:27.646Z WARN High memory usage detected
+2026-05-26T22:02:30.653Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:02:33.664Z WARN SQL syntax warning in query
+2026-05-26T22:02:36.677Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:02:39.682Z INFO Page requested /home
+2026-05-26T22:02:42.681Z INFO Page requested /home
+2026-05-26T22:02:45.689Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:02:48.694Z WARN SQL syntax warning in query
+2026-05-26T22:02:51.698Z FATAL Out of memory - crash imminent
+2026-05-26T22:02:54.707Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:02:57.718Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:03:00.726Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:03:03.727Z INFO Page requested /home
+2026-05-26T22:03:06.732Z INFO User logged in
+2026-05-26T22:03:09.742Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:03:12.755Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:03:15.762Z FATAL Out of memory - crash imminent
+2026-05-26T22:03:18.775Z FATAL Out of memory - crash imminent
+2026-05-26T22:03:21.788Z FATAL Out of memory - crash imminent
+2026-05-26T22:03:24.792Z INFO User logged in
+2026-05-26T22:03:27.801Z INFO Page requested /home
+2026-05-26T22:03:30.806Z INFO User logged in
+2026-05-26T22:03:33.809Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:03:36.813Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:03:39.815Z WARN High memory usage detected
+2026-05-26T22:03:42.828Z FATAL Out of memory - crash imminent
+2026-05-26T22:03:45.841Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:03:48.845Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:03:51.851Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:03:54.853Z INFO User logged in
+2026-05-26T22:03:57.865Z WARN SQL syntax warning in query
+2026-05-26T22:04:00.866Z INFO Page requested /home
+2026-05-26T22:04:03.882Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:04:06.890Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:04:09.895Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:04:12.898Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:04:15.903Z WARN High memory usage detected
+2026-05-26T22:04:18.905Z FATAL Out of memory - crash imminent
+2026-05-26T22:04:21.917Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:04:24.923Z WARN SQL syntax warning in query
+2026-05-26T22:04:27.936Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:04:30.948Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:04:33.961Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:04:36.961Z INFO Page requested /home
+2026-05-26T22:04:39.971Z INFO Page requested /home
+2026-05-26T22:04:42.985Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:04:45.991Z INFO User logged in
+2026-05-26T22:04:49.002Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:04:52.015Z INFO User logged in
+2026-05-26T22:04:55.027Z INFO Page requested /home
+2026-05-26T22:04:58.032Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:05:01.032Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:05:04.037Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:05:07.047Z ERROR Null pointer exception in AuthManager
+2026-05-26T22:05:10.048Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
+2026-05-26T22:05:13.061Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:05:16.072Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:05:19.086Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:05:22.091Z WARN Invalid credentials provided (AUTH_FAIL) from 192.168.1.5
+2026-05-26T22:05:25.098Z ERROR SQL injection signature detected - DROP TABLE users
+2026-05-26T22:05:28.102Z ERROR Connection timeout on DB_POOL
+2026-05-26T22:05:31.110Z WARN Invalid credentials provided (AUTH_FAIL) from 10.0.0.99
