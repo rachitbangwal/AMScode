@@ -1,8 +1,10 @@
 import { Router, Request, Response } from 'express';
 import { readFile, readdir, stat, writeFile, mkdir } from 'fs/promises';
 import { join } from 'path';
+import { authMiddleware } from '../middleware/auth.js';
 
 export const fsRouter = Router();
+fsRouter.use(authMiddleware);
 
 /**
  * GET /api/fs/readdir?path=<dir>

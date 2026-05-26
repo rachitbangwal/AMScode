@@ -5,8 +5,10 @@ import { join } from 'path';
 import { tmpdir } from 'os';
 import { v4 as uuidv4 } from 'uuid';
 import { logger } from '../index.js';
+import { authMiddleware } from '../middleware/auth.js';
 
 export const compileRouter = Router();
+compileRouter.use(authMiddleware);
 
 // Locate the ams.exe compiler
 const COMPILER_PATH =

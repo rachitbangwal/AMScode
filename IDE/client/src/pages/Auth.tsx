@@ -1,6 +1,6 @@
 import { useState, FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { apiPost, setToken, setStoredUser } from '../lib/api';
+import { apiPost, setToken, setRefreshToken, setStoredUser } from '../lib/api';
 import { Shield, LogIn, UserPlus, Eye, EyeOff } from 'lucide-react';
 
 export function AuthPage() {
@@ -20,8 +20,9 @@ export function AuthPage() {
     try {
       const endpoint = mode === 'login' ? '/auth/login' : '/auth/register';
       const body = mode === 'login' ? { email, password } : { name, email, password };
-      const data = await apiPost<{ user: any; token: string }>(endpoint, body);
-      setToken(data.token);
+      const data = await apiPost<{ user: any; accessToken: string; refreshToken: string }>(endpoint, body);
+      setToken(data.accessToken);
+      setRefreshToken(data.refreshToken);
       setStoredUser(data.user);
       navigate('/projects');
     } catch (err) {

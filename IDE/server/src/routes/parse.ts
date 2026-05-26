@@ -4,8 +4,10 @@ import { join } from 'path';
 import { tmpdir } from 'os';
 import { v4 as uuidv4 } from 'uuid';
 import { parseAMS } from '../services/parser.js';
+import { authMiddleware } from '../middleware/auth.js';
 
 export const parseRouter = Router();
+parseRouter.use(authMiddleware);
 
 /**
  * POST /api/parse

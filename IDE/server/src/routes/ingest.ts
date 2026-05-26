@@ -1,6 +1,8 @@
 import { Router, Request, Response } from 'express';
+import { authMiddleware } from '../middleware/auth.js';
 
 export const ingestRouter = Router();
+ingestRouter.use(authMiddleware);
 
 // In-memory telemetry store (replace with MongoDB later)
 const telemetry: TelemetryEntry[] = [];

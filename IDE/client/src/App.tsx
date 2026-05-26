@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate, Link, useLocation, useNavigate } from 'react-router-dom';
 import { useState, useCallback, useEffect, useRef } from 'react';
 import { Shield, Code, LogOut, FolderPlus, Folder } from 'lucide-react';
-import { getToken, clearToken, getStoredUser } from './lib/api';
+import { getToken, clearAllTokens, getStoredUser } from './lib/api';
 import { NotificationCenter } from './components/NotificationCenter/NotificationCenter';
 
 // IDE Components
@@ -49,8 +49,7 @@ function PlatformLayout({ children }: { children: React.ReactNode }) {
   const user = getStoredUser();
 
   const handleLogout = () => {
-    clearToken();
-    localStorage.removeItem('ams_user');
+    clearAllTokens();
     navigate('/auth');
   };
 

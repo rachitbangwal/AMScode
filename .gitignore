@@ -24,3 +24,4 @@ ams-lang-updated/generated/
 # OS
 .DS_Store
 Thumbs.db
+IDE/postgres_data/

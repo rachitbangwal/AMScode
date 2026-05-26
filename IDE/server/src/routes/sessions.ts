@@ -1,7 +1,9 @@
 import { Router, Request, Response } from 'express';
 import { sessionManager } from '../index.js';
+import { authMiddleware } from '../middleware/auth.js';
 
 export const sessionsRouter = Router();
+sessionsRouter.use(authMiddleware);
 
 /**
  * GET /api/sessions

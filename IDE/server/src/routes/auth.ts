@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import bcrypt from 'bcryptjs';
 import { prisma } from '../lib/prisma.js';
-import { signToken } from '../middleware/auth.js';
+import { signToken, signRefreshToken, verifyToken, verifyRefreshToken } from '../middleware/auth.js';
 
 export const authRouter = Router();
 
@@ -31,9 +31,11 @@ authRouter.post('/register', async (req: Request, res: Response): Promise<void> 
       select: { id: true, name: true, email: true, system_role: true },
     });
 
-    const token = signToken({ userId: user.id, email: user.email, role: user.system_role });
+    const tokenPayload = { userId: user.id, email: user.email, role: user.system_role };
+    const accessToken = signToken(tokenPayload);
+    const refreshToken = signRefreshToken(tokenPayload);
 
-    res.status(201).json({ user, token });
+    res.status(201).json({ user, accessToken, refreshToken });
   } catch (err) {
     res.status(500).json({ error: (err as Error).message });
   }
@@ -60,15 +62,57 @@ authRouter.post('/login', async (req: Request, res: Response): Promise<void> => 
       return;
     }
 
-    const token = signToken({ userId: user.id, email: user.email, role: user.system_role });
+    const tokenPayload = { userId: user.id, email: user.email, role: user.system_role };
+    const accessToken = signToken(tokenPayload);
+    const refreshToken = signRefreshToken(tokenPayload);
 
     res.json({
       user: { id: user.id, name: user.name, email: user.email, system_role: user.system_role },
-      token,
+      accessToken,
+      refreshToken,
     });
   } catch (err) {
     res.status(500).json({ error: (err as Error).message });
   }
+});
+
+/** POST /api/auth/refresh — exchange a valid refresh token for a new token pair */
+authRouter.post('/refresh', async (req: Request, res: Response): Promise<void> => {
+  try {
+    const { refreshToken } = req.body;
+    if (!refreshToken) {
+      res.status(400).json({ error: 'refreshToken is required' });
+      return;
+    }
+
+    // Verify the refresh token
+    const payload = verifyRefreshToken(refreshToken);
+
+    // Ensure user still exists (they could have been deleted since token was issued)
+    const user = await prisma.user.findUnique({
+      where: { id: payload.userId },
+      select: { id: true, email: true, system_role: true },
+    });
+
+    if (!user) {
+      res.status(401).json({ error: 'User no longer exists' });
+      return;
+    }
+
+    // Issue a fresh token pair (token rotation)
+    const tokenPayload = { userId: user.id, email: user.email, role: user.system_role };
+    const newAccessToken = signToken(tokenPayload);
+    const newRefreshToken = signRefreshToken(tokenPayload);
+
+    res.json({ accessToken: newAccessToken, refreshToken: newRefreshToken });
+  } catch {
+    res.status(401).json({ error: 'Invalid or expired refresh token' });
+  }
+});
+
+/** POST /api/auth/logout — client-side token clearing (server is stateless) */
+authRouter.post('/logout', (_req: Request, res: Response): void => {
+  res.json({ ok: true, message: 'Logged out successfully' });
 });
 
 /** GET /api/auth/me — get current user profile */
@@ -76,8 +120,7 @@ authRouter.get('/me', async (req: Request, res: Response): Promise<void> => {
   try {
     const header = req.headers.authorization;
     if (!header?.startsWith('Bearer ')) { res.status(401).json({ error: 'No token' }); return; }
-    const jwt = await import('../middleware/auth.js');
-    const payload = jwt.verifyToken(header.slice(7));
+    const payload = verifyToken(header.slice(7));
 
     const user = await prisma.user.findUnique({
       where: { id: payload.userId },
