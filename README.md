@@ -98,7 +98,18 @@ DB_NAME=ams_db
 DATABASE_URL=postgresql://user:password@localhost:5432/ams_db?schema=public
 PRISMA_CLIENT_ENGINE_TYPE=binary
 PRISMA_CLI_QUERY_ENGINE_TYPE=binary
+JWT_SECRET=your-strong-random-secret-key-at-least-32-chars
+JWT_REFRESH_SECRET=another-strong-random-secret-key
+JWT_ACCESS_EXPIRY=15m
+JWT_REFRESH_EXPIRY=7d
 ```
+
+> **Important:** **must** set `JWT_SECRET` and `JWT_REFRESH_SECRET` to strong, unique random values. The server will refuse to start if these are missing or left as default placeholders.
+>
+> Generate secure values with:
+> ```bash
+> openssl rand -base64 48
+> ```
 
 ### Build and Launch
 Only for first time usage or after making changes to the codebase:
